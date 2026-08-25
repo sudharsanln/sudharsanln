@@ -1,6 +1,6 @@
 # Hi, I'm LN Sudharsan 
 
-🎓 I'm a third-year CS undergrad passionate about full-stack development, AI, and building impactful tech.
+🎓 I'm a final-year CS undergrad passionate about full-stack development, AI, and building impactful tech.
 
 ## Projects
 - **College Chatbot** – RAG-based chatbot built with FastAPI, LangChain, and React
