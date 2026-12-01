@@ -14,7 +14,7 @@
 
 ## Contact Me
 - Mail : [lnsudhu2006@gmail.com](mailto:lnsudhu2006@gmail.com)
-- LinkedIn : (https://www.linkedin.com/in/ln-sudharsan-0694302b3/)
+- LinkedIn : (https://www.linkedin.com/in/sudharsan-ln-0694302b3/)
 - GitHub : (https://github.com/sudharsanln)
 
 ---
